@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg bg-secondary shadow fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" style="color: rgb(228, 110, 14);" href="#">Fashion shop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./projectbootsrap.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">clothes</a></li>
+              <li><a class="dropdown-item" href="#">Shoes</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Bag</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true"></a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-dark" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- slide -->
+  <div id="carouselExampleFade" class="carousel slide carousel-fade">
+    <div class="carousel-inner" style="margin-top: 70px;">
+      <div class="carousel-item active">
+        <img src="https://i.pinimg.com/736x/93/d8/f3/93d8f306b7793fc51a70be8aff41fe75.jpg" class="d-block w-100"
+          style="height: 60vh;" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+  </div>
+  <!--  -->
+  <div class="d-flex flex-wrap gap-5  p-3 justify-content-center ">
+    <a href="./T_clothes.html" class="btn btn-outline-secondary text-dark rounded-4 px-4 py-2 fw-medium  shadow-sm bg-danger">
+      Clothes
+    </a>
+    <a href="./shoes.html" class="btn btn-outline-secondary text-dark rounded-4 px-4 py-2 fw-medium  shadow-sm  bg-danger">
+      Shoes
+    </a>
+    <a href="./Bag.html" class="btn btn-outline-secondary text-dark rounded-4 px-4 py-2 fw-medium  shadow-sm  bg-danger">
+      Bag
+    </a>
+  </div>
+  <!-- Feature -->
+  <div class="container-fluid shadow py-3 w-75">
+    <h1 class="text-center fw-bold mb-4" style="color: rgb(229, 79, 19);">Category</h1>
+
+    <div class="container ">
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3 justify-content-center">
+
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/00/3c/19/003c1940a376ad379817830633a5f98b.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold">set</p>
+        </div>
+
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/03/66/4a/03664a01a46b9a1d8b7bc3e18007e5c7.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold">set</p>
+        </div>
+
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/65/3c/21/653c2178cb908076719400a51fbabd9b.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold ">shoes</p>
+        </div>
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/9d/93/3b/9d933b02e5f2ef66e7a5b9410d10a6e1.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold">balance</p>
+        </div>
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/30/01/27/3001271da9eb5119e764c50237a9e61e.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold">bag</p>
+        </div>
+        <div class="col text-center">
+          <div class="d-flex justify-content-center align-items-center mb-2" style="height: 120px;">
+            <img src="https://i.pinimg.com/736x/ec/7f/c6/ec7fc6743773739a25c8d8ca652deabb.jpg"
+              class="img-fluid h-100 object-fit-contain" alt="Dress">
+          </div>
+          <p class="fw-bold ">bag</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!--  -->
+  <div id="carouselExampleControlsNoTouching" class="carousel slide p-3" data-bs-touch="false">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://i.pinimg.com/736x/dd/35/45/dd354522de7b5d53ab1e006ee8dfd7ef.jpg" class="d-block w-100"
+          alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://i.pinimg.com/736x/74/74/61/747461281e6e2d6b7be906c2b5fd5804.jpg" class="d-block w-100"
+          alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://i.pinimg.com/736x/6e/a2/18/6ea218ba366a550bceeb8984c6023f4b.jpg" class="d-block w-100"
+          alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControlsNoTouching"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!--  -->
+  <div class="container-fluid shadow py-5">
+    <h1 class="text-center mb-5 fw-bold" style="color: rgb(229, 79, 19);">Popular Products</h1>
+
+    <div class="row g-4 p-2 ">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/12/4c/0d/124c0d6bd5e6b195d15d34e91b5adf60.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-0">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/1200x/e6/c8/db/e6c8dbcc3425d2de6fec6f49e60b5b26.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-0">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/65/e8/c5/65e8c59316070637ad902bbfa01b9596.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-0">
+              $40.00
+            </p>
+          </div>
+ <div>
+              <button class="w-100 rounded-5 bg-primary">Add to card</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/d3/11/b1/d311b1abf6914edc157c76b79bf0004c.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-0">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/69/ca/fb/69cafbe01cc479438ea6a69f5580d0a4.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-3">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary mb-3">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/d2/25/49/d22549a02cb4fd9af641ffdeff0597ff.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class="text-uppercase fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Clothes
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-3">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary mb-3">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/46/94/a3/4694a349fea3801dc45f37d080257f03.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class=" fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Bag
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-3">
+              $40.00
+            </p>
+          </div>
+          <div>
+            <button class="w-100 rounded-5 bg-primary mb-3">Add to card</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden idx-card">
+
+          <div class="overflow-hidden" style="height: 350px;">
+            <img src="https://i.pinimg.com/736x/b5/99/f2/b599f20ddb5f61370a808c2f3ef718da.jpg"
+              class="img-fluid h-100 w-100 object-fit-cover" alt="Embroidered Bodysuit">
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between p-3">
+            <div>
+              <h6 class=" fw-bold mb-2" style="letter-spacing: 1px; font-size: 0.85rem;">
+                Bag
+              </h6>
+              <p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-star-fill " style="color: rgb(207, 171, 10);" viewBox="0 0 16 16">
+                  <path
+                    d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
+                </svg>
+              </p>
+            </div>
+
+            <p class="fw-bold fs-5  mb-4">
+              $100.00
+            </p>
+            <div>
+              <button class="w-100 rounded-5 bg-primary">Add to card</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <h1 class="d-flex justify-content-center text-bg-secondary p-2">Welcome to order</h1>
+    <div class="container mt-3">
+      <div class="w-100" style="border: 1px solid gray;">
+        <div class="p-4 m-lg-5">
+          <h1 class="fs-1"
+            style="color: rgb(33, 31, 31); font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+            Thank for use our website</h1>
+          <h1 class="fs-2" style="color: rgb(182, 95, 95);">We have more option for you...</h1>
+          <h1 style="color: rgb(228, 18, 18); font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+            contact for more.</h1>
+        </div>
+        <divc class="container align-items-center ">
+          <div class="w-100 d-flex">
+            <form action="" class="mb-5 w-50"
+              style="width: 99%; height: 60vh; border: 1px solid gray; margin: auto; margin-left: 40px;">
+              <div class="p-2">
+                <label for="" class="fw-bold fs-4"
+                  style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Enter your
+                  name</label><br>
+                <input type="text" class="d-flex shadow border-1" placeholder="Enter your name"
+                  style="width: 95%; height: 40px; border-radius: 20px;"><br>
+
+                <label for="" class="fw-bold fs-4"
+                  style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Enter
+                  email</label><br>
+                <input type="text" class="d-flex shadow border-1" placeholder="Enter your email"
+                  style="width: 95%; height: 40px; border-radius: 20px;"><br>
+
+                <label for="" class="fw-bold fs-4"
+                  style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Enter
+                  phone</label><br>
+                <input type="text" class="d-flex shadow border-1" placeholder="Enter your phone"
+                  style="width: 95%; height: 40px; border-radius: 20px;">
+
+                <label for="" class="fw-bold fs-4 p-2">Contact</label><br>
+                <textarea name="" id="" class="w-75 h-50 m-1 mb-5"></textarea>
+
+              </div>
+            </form>
+            <div>
+              <img src="https://i.pinimg.com/1200x/38/86/c2/3886c2bfaa3b353832ff209d3d307db0.jpg" alt="" class="p-1"
+                style="width: 100%; height: 60vh; margin-right: 160px;">
+            </div>
+          </div>
+          <button class="w-25 mb-4 m-lg-3 rounded-5 bg-danger fs-3 ">button</button>
+      </div>
+    </div>
+    <!--  -->
+    <h1 class="fs-2 fw-bold text-primary d-flex justify-content-center">Thank you for order</h1>
+    <div class="container-fluid bg-secondary text-center mt-3">
+      <h1 class="text-light fw-bold fs-6 fs-2 p-3">@ 2026 fashion. Welcome! Enjoy exclusive on your first
+        order.</h1>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+</body>
+
+</html>
